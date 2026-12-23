@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /send-form.php
+
+Sitemap: https://venturexrcm.com/sitemap.xml
